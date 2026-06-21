@@ -75,4 +75,3 @@ The database tables are created automatically when the app starts.
 
 Eleanor.Z.Conteh
 
-Prepared for a Health Clinic Management System project.
